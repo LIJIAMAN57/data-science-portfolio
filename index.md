@@ -26,7 +26,7 @@ Hello! I am LI JIAMAN (mc64362), a postgraduate student in Teaching Analytics / 
 - **Limitation**: The sum is not the official medal table. A team medal is counted once for every athlete, and the comparison is not adjusted for population or GDP.
 - **Project Status**: Completed
 - **Repository Link**: [View Data Science Project on GitHub](https://github.com/LIJIAMAN57/data-science-project)
-
+- **Interactive demo**: The Bokeh notebook filters the same scatter plot with two sliders, maximum number of athletes and maximum medal-flag sum. [Open mc64362_Activity9.02.ipynb](https://github.com/LIJIAMAN57/data-science-project/blob/main/cisc7204-sugex09-mc64362/P2_folder/Jupyter%20Notebooks/mc64362_Activity9.02.ipynb)
 ---
 
 ## 📬 Contact & Links
