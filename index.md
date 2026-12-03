@@ -1,6 +1,6 @@
 # Welcome to My Data Science Portfolio
 
-Hello! I am a postgraduate student majoring in Teaching Analytics / Data Science. This portfolio highlights my core technical projects, interactive data visualizations, and analytical skills developed during my coursework.
+Hello! I am LI JIAMAN (mc64362), a postgraduate student in Teaching Analytics / Data Science. This portfolio highlights the technical work from my coursework.
 
 ---
 
@@ -14,8 +14,16 @@ Hello! I am a postgraduate student majoring in Teaching Analytics / Data Science
 ## 📊 Featured Projects
 
 ### 1. Rio 2016 Olympics Medal Analysis
-- **Research Question**: How does the size of a country's athletic delegation relate to its total medal count in the 2016 Olympic Games?
-- **Key Findings**: Data aggregation and interactive Bokeh scatter plots demonstrate a positive scaling relationship between athlete count and total medals won.
+
+- **Research Question**: How does the size of a country's athletic delegation relate to its medal count at the Rio 2016 Olympic Games?
+- **Visualization**:
+
+![Rio Olympics 2016 medal comparison. Each point is one country. The horizontal axis is the sum of athlete medal flags, and the vertical axis is the number of athletes.](figures/athletes_vs_medal_flags.svg)
+
+![Top 10 countries by the sum of athlete medal flags at Rio 2016.](figures/top10_medal_flags.svg)
+
+- **Key Findings**: Across 207 countries, the number of athletes and the sum of athlete medal flags have a Pearson correlation of 0.869. The United States has the largest delegation (567 athletes) and the highest sum (264 medal flags). Germany, Great Britain, Russia, and China are the next four countries on that sum.
+- **Limitation**: The sum is not the official medal table. A team medal is counted once for every athlete, and the comparison is not adjusted for population or GDP.
 - **Project Status**: Completed
 - **Repository Link**: [View Data Science Project on GitHub](https://github.com/LIJIAMAN57/data-science-project)
 
